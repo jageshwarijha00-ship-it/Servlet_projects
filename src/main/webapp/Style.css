@@ -1,0 +1,65 @@
+/* Complete page styling */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+}
+
+/* Form container */
+form {
+    width: 600px;
+    margin: 100px auto;
+    padding: 45px 40px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+/* Form group */
+.mb-3 {
+    margin-bottom: 25px;
+}
+
+/* Labels */
+.form-label {
+    display: block;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 12px;
+    color: #333333;
+}
+
+/* Input fields */
+.form-control {
+    width: 100%;
+    padding: 14px 15px;
+    font-size: 16px;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+/* Input focus effect */
+.form-control:focus {
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.15);
+}
+
+/* Submit button */
+.btn-primary {
+    width: 100%;
+    padding: 15px;
+    background-color: #0879c9;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* Button hover */
+.btn-primary:hover {
+    background-color: #0565aa;
+}
